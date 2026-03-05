@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drive Elite - Testeur d'alcoolémie pour voiture</title>
+    <style>
+        /* Styles généraux */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            margin: 5px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #004aad;
+            text-align: center;
+        }
+
+        .product-image {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .product-image img {
+            max-width: 350px;
+            border-radius: 10px;
+        }
+
+        /* Boutons */
+        .btn {
+            display: inline-block;
+            background-color: #ffcc00;
+            color: #004aad;
+            font-weight: bold;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-align: center;
+            margin: 10px 0;
+            transition: background-color 0.3s, color 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #004aad;
+            color: #ffcc00;
+        }
+
+        /* Caractéristiques */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            padding: 10px 0;
+            font-size: 1.1em;
+        }
+
+        /* Formulaire */
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        form input, form select, form button {
+            padding: 12px;
+            margin: 10px 0;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background-color: #004aad;
+            color: white;
+            border: none;
+            font-weight: bold;
+        }
+
+        form button:hover {
+            background-color: #003080;
+        }
+
+        /* Fonctionnement en étapes */
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+
+        .step {
+            width: 250px;
+            text-align: center;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #f0f4f8;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .step h3 {
+            margin-top: 15px;
+            color: #004aad;
+        }
+
+        /* Avis clients */
+        .reviews {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .review {
+            width: 300px;
+            background-color: #f0f4f8;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .review p {
+            font-style: italic;
+        }
+
+        .review .author {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .steps, .reviews {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .step, .review {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Drive Elite</h1>
+    <p>Votre dispositif de test d'alcoolémie pour voiture</p>
+    <nav>
+        <a href="#presentation">Présentation</a>
+        <a href="#caracteristiques">Caractéristiques</a>
+        <a href="#fonctionnement">Fonctionnement</a>
+        <a href="#avis">Avis</a>
+        <a href="#acheter">Acheter</a>
+    </nav>
+</header>
+
+<section id="presentation">
+    <h2>Présentation du produit</h2>
+    <div class="product-image">
+       
+    </div>
+    <p style="text-align:center; font-size: 1.1em;">
+        Le Drive Elite est un dispositif portable et fiable pour tester votre taux d'alcoolémie avant de prendre le volant.
+        Conçu pour la sécurité, il vous aide à prendre des décisions responsables et à protéger votre vie et celle des autres.
+    </p>
+    <div style="text-align:center;">
+        <a href="#acheter" class="btn">Acheter maintenant</a>
+    </div>
+</section>
+
+<section id="caracteristiques">
+    <h2>Caractéristiques principales</h2>
+    <ul>
+        <li>Résultats rapides et précis en quelques secondes</li>
+        <li>Portable et facile à utiliser</li>
+        <li>Compatible avec toutes les voitures</li>
+        <li>Écran LED clair pour lecture facile</li>
+        <li>Alarme en cas de dépassement du taux légal</li>
+    </ul>
+</section>
+
+<section id="fonctionnement">
+    <h2>Comment ça fonctionne ?</h2>
+    <div class="steps">
+        <div class="step">
+            <img src="https://via.placeholder.com/100.png?text=1" alt="Étape 1">
+            <h3>Étape 1</h3>
+            <p>Soufflez dans l'appareil avant de prendre le volant.</p>
+        </div>
+        <div class="step">
+            <img src="https://via.placeholder.com/100.png?text=2" alt="Étape 2">
+            <h3>Étape 2</h3>
+            <p>Le dispositif mesure votre taux d'alcoolémie.</p>
+        </div>
+        <div class="step">
+            <img src="https://via.placeholder.com/100.png?text=3" alt="Étape 3">
+            <h3>Étape 3</h3>
+            <p>Consultez le résultat sur l'écran LED et décidez en toute sécurité.</p>
+        </div>
+    </div>
+</section>
+
+<section id="avis">
+    <h2>Avis clients</h2>
+    <div class="reviews">
+        <div class="review">
+            <p>"Grâce à Drive Elite, je me sens beaucoup plus en sécurité au volant. Très facile à utiliser !"</p>
+            <div class="author">- Sophie L.</div>
+        </div>
+        <div class="review">
+            <p>"Petit, pratique et fiable. Je le recommande à tous mes amis conducteurs."</p>
+            <div class="author">- Marc D.</div>
+        </div>
+        <div class="review">
+            <p>"Un excellent produit pour éviter de prendre le volant après avoir bu. Indispensable !"</p>
+            <div class="author">- Clara T.</div>
+        </div>
+    </div>
+</section>
+
+<section id="acheter">
+        <h2>Acheter Drive Elite</h2>
+        <p>Remplissez le formulaire ci-dessous pour commander votre Drive Elite :</p>
+        <form action="#" method="post">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="quantite">Quantité :</label>
+            <input type="number" id="quantite" name="quantite" min="1" value="1" required>
+
+            <label for="livraison">Méthode de livraison :</label>
+            <select id="livraison" name="livraison" required>
+                <option value="standard">Standard</option>
+                <option value="express">Express</option>
+            </select>
+
+            <button type="submit">Commander</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 Drive Elite. Tous droits réservés.
+    </footer>
+</body>
+</html>
